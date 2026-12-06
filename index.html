@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1565C0">
+<meta name="description" content="Adrenal insufficiency: identification and management. A plain-language teaching summary based on NICE guideline NG243.">
+<title>Adrenal Care – NG243 teaching summary</title>
+<style>
+:root{--blue:#1565C0;--blue-d:#0D47A1;--blue-l:#E3EEFB;--bg:#EEF4FB;--card:#fff;--ink:#10223D;--muted:#5A6B82;--line:#DCE6F2;--red:#C62828;--red-l:#FDECEC;--amber:#E8930C;--amber-l:#FFF5E0;--green:#2E7D32;--green-l:#E7F4EA;--teal:#00796B;--teal-l:#E0F2F1;--purple:#6A1B9A;--purple-l:#F3E8F8;--r:16px}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;background:#D9E5F3;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:15px;line-height:1.45;-webkit-text-size-adjust:100%}
+.app{max-width:480px;margin:0 auto;min-height:100vh;background:var(--bg);display:flex;flex-direction:column}
+header{background:linear-gradient(160deg,#1565C0,#0F4FA0);color:#fff;padding:14px 16px 18px;border-radius:0 0 24px 24px}
+.hrow{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;min-width:0}
+.ring{width:26px;height:26px;border:4px solid #fff;border-radius:50%;flex:none}
+.brand b{display:block;font-size:17px;line-height:1.1}
+.brand small{display:block;font-size:11.5px;opacity:.85}
+.seg{display:flex;background:rgba(255,255,255,.18);border-radius:999px;padding:3px;flex:none}
+.seg button{border:0;background:transparent;color:#fff;font:600 12.5px/1 system-ui,sans-serif;padding:8px 11px;border-radius:999px;cursor:pointer}
+.seg button.on{background:#fff;color:var(--blue)}
+.badge{display:inline-block;background:#FFB300;color:#3B2600;font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:999px;margin-top:12px}
+h1{font-size:19px;margin:10px 0 0;line-height:1.25}
+.back{color:#fff;opacity:.9;font-size:13px;text-decoration:none;display:inline-block;margin-top:10px}
+main{flex:1;padding:14px 14px 24px}
+.card{background:var(--card);border-radius:var(--r);padding:16px;margin:0 0 14px;box-shadow:0 1px 3px rgba(16,34,61,.06)}
+.card h2{font-size:16px;margin:0 0 10px}
+.card h3{font-size:14.5px;margin:16px 0 6px}
+.card h2+h3,.card h3:first-child{margin-top:0}
+.card p{margin:0 0 8px}
+.muted{color:var(--muted);font-weight:500}
+.small{font-size:13px;color:var(--muted);margin:10px 0 0}
+.src{font-size:11.5px;color:#7A8AA0;margin:10px 0 0!important}
+.alert .src{color:#FFD9D9}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tile{border-radius:12px;padding:10px}
+.tile .l{font-size:11.5px;font-weight:700}
+.tile .v{font-size:22px;font-weight:800;line-height:1.1;margin:4px 0 2px}
+.tile .u{font-size:11px;color:var(--muted);line-height:1.3}
+.t-green{background:var(--green-l)}.t-green .v,.t-green .l{color:var(--green)}
+.t-amber{background:var(--amber-l)}.t-amber .v,.t-amber .l{color:#A85F00}
+.t-red{background:var(--red-l)}.t-red .v,.t-red .l{color:var(--red)}
+.bigbtns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 16px}
+.bigbtn{border-radius:var(--r);padding:14px;color:#fff;text-decoration:none;display:flex;flex-direction:column;gap:4px;min-height:122px}
+.bigbtn.red{background:var(--red)}.bigbtn.amber{background:var(--amber)}
+.bigbtn strong{font-size:16.5px;margin-top:auto}
+.bigbtn span{font-size:12.5px;opacity:.95}
+.sect{font-size:15px;margin:4px 2px 10px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+.gi{background:#fff;border-radius:var(--r);padding:14px;text-decoration:none;color:var(--ink);box-shadow:0 1px 3px rgba(16,34,61,.06)}
+.gi .ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;margin-bottom:10px}
+.gi b{display:block;font-size:14.5px;margin-bottom:2px}
+.gi span{font-size:12.5px;color:var(--muted)}
+.c-blue{background:var(--blue-l);color:var(--blue)}.c-teal{background:var(--teal-l);color:var(--teal)}.c-red{background:var(--red-l);color:var(--red)}.c-amber{background:var(--amber-l);color:#A85F00}.c-purple{background:var(--purple-l);color:var(--purple)}.c-green{background:var(--green-l);color:var(--green)}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.list{margin:0;padding-left:18px}.list li{margin:4px 0}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{display:flex;gap:12px;margin:0 0 12px;counter-increment:s}
+.steps li:last-child{margin-bottom:0}
+.steps li::before{content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;font-size:13px;display:grid;place-items:center}
+.alert{background:var(--red);color:#fff}
+.alert h2{color:#fff;font-size:18px}
+.big{font-size:16px}
+.warn{background:var(--amber-l);border:1px solid #F3D9A0}
+.info{background:var(--blue-l)}
+.okc{background:var(--green-l)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 12px;font:600 13px system-ui,sans-serif;color:var(--ink);cursor:pointer}
+.chip.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.res{border-radius:12px;padding:12px 14px;margin-top:12px}
+.res b{display:block;font-size:15px;margin-bottom:4px}
+.res p{margin:0 0 6px}.res p:last-child{margin:0}
+.res.red{background:var(--red-l);color:#6E1010}.res.amber{background:var(--amber-l)}.res.green{background:var(--green-l)}.res.blue{background:var(--blue-l)}
+.hint{color:var(--muted);font-size:13px;margin:10px 0 0}
+.field{display:grid;gap:6px;margin:10px 0}
+.field label{font-size:13px;font-weight:600}
+.field input,.field select{font:inherit;color:var(--ink);padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff;width:100%;min-height:44px}
+.field input:focus,.field select:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tabs{display:flex;background:#fff;border-radius:12px;padding:4px;margin-bottom:14px;gap:4px;box-shadow:0 1px 3px rgba(16,34,61,.06)}
+.tabs button{flex:1;border:0;background:transparent;padding:9px 6px;border-radius:9px;font:600 13px system-ui,sans-serif;color:var(--muted);cursor:pointer}
+.tabs button.on{background:var(--blue);color:#fff}
+.cond{border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:10px}
+.cond h3{margin:0 0 8px!important;font-size:14.5px;color:var(--blue-d)}
+.kv{margin:0 0 8px}.kv:last-child{margin:0}
+.k{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:2px}
+.check{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);cursor:pointer;background:none;border-left:0;border-right:0;border-bottom:0;width:100%;text-align:left;font:inherit;color:inherit}
+.check:first-of-type{border-top:0}
+.box{width:22px;height:22px;border:2px solid #9FB3CC;border-radius:6px;flex:none;display:grid;place-items:center;margin-top:1px}
+.check.on .box{background:var(--green);border-color:var(--green)}
+.check.on .box::after{content:'';width:10px;height:5px;border:2.5px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+.count{float:right;font-size:13px;color:var(--muted);font-weight:600}
+.timer{font-size:34px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:.02em;margin:4px 0}
+.btn{display:inline-block;border:0;border-radius:10px;padding:10px 16px;font:700 14px system-ui,sans-serif;cursor:pointer;background:var(--blue);color:#fff;text-decoration:none;text-align:center}
+.btn.ghost{background:var(--blue-l);color:var(--blue)}
+.btn.white{background:#fff;color:var(--red)}
+.btn.white-o{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+nav{position:sticky;bottom:0;background:#fff;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);padding:6px 0 calc(6px + env(safe-area-inset-bottom));z-index:10}
+nav a{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11.5px;color:var(--muted);text-decoration:none;padding:4px 0}
+nav a.on{color:var(--blue);font-weight:700}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.q{border-top:1px solid var(--line);padding:14px 0 6px}
+.q:first-of-type{border-top:0;padding-top:4px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:10px 12px;margin:6px 0;font:inherit;cursor:pointer;color:var(--ink)}
+.opt.right{border-color:var(--green);background:var(--green-l)}.opt.wrong{border-color:var(--red);background:var(--red-l)}
+.opt:disabled{cursor:default}
+.foot{font-size:12px;color:var(--muted);text-align:center;margin:6px 4px 0}
+a.inl{color:var(--blue);font-weight:600}
+.alert a.inl{color:#fff}
+.term{border-top:1px solid var(--line);padding:10px 0}
+.term:first-of-type{border-top:0;padding-top:0}
+.term b{display:block}
+.pill{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--blue-l);color:var(--blue);margin-left:6px;vertical-align:2px}
+.exp{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:center;margin:8px 0}
+.exp label{font-weight:600;font-size:13.5px}
+.exp .st{grid-column:2;font-size:12.5px}
+.st.bad{color:var(--red);font-weight:700}.st.ok{color:var(--green);font-weight:600}.st.soon{color:#A85F00;font-weight:700}
+@media (max-width:370px){.tiles{grid-template-columns:1fr 1fr}.tile .v{font-size:19px}.seg button{padding:8px 8px}}
+@media print{nav,.seg,.bigbtns{display:none}body,.app{background:#fff}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="hrow">
+      <a class="brand" href="#home"><span class="ring" aria-hidden="true"></span><span><b>Adrenal Care</b><small>Adrenal insufficiency · based on NICE NG243</small></span></a>
+      <div class="seg" role="group" aria-label="Age group">
+        <button type="button" data-act="age" data-v="adult">16+</button>
+        <button type="button" data-act="age" data-v="child">Under 16</button>
+      </div>
+    </div>
+    <span class="badge">Teaching summary</span>
+    <h1 id="htitle"></h1>
+    <a class="back" id="hback" href="#home" hidden>‹ Back to home</a>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <nav aria-label="Main">
+    <a href="#home" data-nav="home"><svg class="i" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg>Home</a>
+    <a href="#crisis" data-nav="crisis"><svg class="i" viewBox="0 0 24 24"><path d="M12 3 2 21h20L12 3z"/><path d="M12 10v5M12 18h.01"/></svg>Crisis</a>
+    <a href="#sick" data-nav="sick"><svg class="i" viewBox="0 0 24 24"><path d="M14 14.8V5a2 2 0 1 0-4 0v9.8a4 4 0 1 0 4 0z"/></svg>Sick day</a>
+    <a href="#meds" data-nav="meds"><svg class="i" viewBox="0 0 24 24"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7z"/><path d="m8.5 8.5 7 7"/></svg>Medicines</a>
+    <a href="#care" data-nav="care"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Care</a>
+  </nav>
+</div>
+
+<script>
+(function(){
+'use strict';
+
+/* ---------- state ---------- */
+var KEY='adrenal-care-ng243-v1';
+var S={age:'adult',checks:{},kitHave:{},kit:{},quiz:{}};          // saved on this device: preferences, checklists, kit dates, quiz
+try{var saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved&&typeof saved==='object'){for(var k in S){if(saved[k]!==undefined)S[k]=saved[k];}}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+var T={};                                                       // not saved: calculator inputs and tab choices
+var timerEnd=null,timerInt=null;
+
+var BSPED='https://www.bsped.org.uk/clinical-resources/bsped-adrenal-insufficiency-consensus-guidelines/';
+var NICE='https://www.nice.org.uk/guidance/ng243';
+
+/* ---------- helpers ---------- */
+function A(){return S.age==='adult';}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function src(r){return '<p class="src">NICE NG243 · '+r+'</p>';}
+function ul(a){return '<ul class="list">'+a.map(function(i){return '<li>'+i+'</li>';}).join('')+'</ul>';}
+function steps(a){return '<ol class="steps">'+a.map(function(i){return '<li><div>'+i+'</div></li>';}).join('')+'</ol>';}
+function card(title,body,cls){return '<section class="card '+(cls||'')+'">'+(title?'<h2>'+title+'</h2>':'')+body+'</section>';}
+function tile(c,l,v,u){return '<div class="tile t-'+c+'"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="u">'+u+'</div></div>';}
+function num(id){var v=parseFloat(String(T[id]==null?'':T[id]).replace(',','.'));return isFinite(v)?v:null;}
+function fmt(n){var r=Math.round(n*100)/100;return String(r);}
+function out(id,h){var el=document.getElementById(id);if(el)el.innerHTML=h;}
+function val(id){return T[id]==null?'':esc(T[id]);}
+function bsped(t){return '<a class="inl" href="'+BSPED+'" target="_blank" rel="noopener">'+(t||'BSPED consensus guidelines')+'</a>';}
+function checkItem(group,id,html){var on=!!(S[group]&&S[group][id]);return '<button type="button" class="check'+(on?' on':'')+'" data-act="check" data-g="'+group+'" data-id="'+id+'" aria-pressed="'+on+'"><span class="box" aria-hidden="true"></span><span>'+html+'</span></button>';}
+function countOf(group,ids){var n=0;ids.forEach(function(i){if(S[group][i])n++;});return n;}
+var IC={
+  search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
+  pill:'<path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7z"/><path d="m8.5 8.5 7 7"/>',
+  kit:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M12 11v5M9.5 13.5h5"/>',
+  down:'<path d="M3 6l6 6 4-4 8 8"/><path d="M21 11v5h-5"/>',
+  heart:'<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>',
+  cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+  book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/>',
+  thermo:'<path d="M14 14.8V5a2 2 0 1 0-4 0v9.8a4 4 0 1 0 4 0z"/>',
+  alert:'<path d="M12 3 2 21h20L12 3z"/><path d="M12 10v5M12 18h.01"/>'
+};
+function icon(n){return '<svg class="i" viewBox="0 0 24 24" aria-hidden="true">'+IC[n]+'</svg>';}
+function dParse(s){var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||'');return m?new Date(+m[1],+m[2]-1,+m[3]):null;}
+function dFmt(d){return d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'});}
+function addDays(d,n){var x=new Date(d.getTime());x.setDate(x.getDate()+n);return x;}
+
+/* ---------- pages ---------- */
+var P={};
+var TITLES={home:'Steroids are life-saving. Never stop them suddenly.',crisis:'Adrenal crisis',sick:'Sick days and stress',meds:'Medicines',care:'Follow-up and support',identify:'Spot it and test',kit:'Emergency kit',taper:'Stopping steroids safely',preg:'Pregnancy',learn:'Learn'};
+
+P.home=function(){
+  var a=A();
+  var tiles=a
+    ? tile('green','Daily replacement','15–25','mg hydrocortisone a day')+tile('amber','Sick-day minimum','40','mg hydrocortisone a day')+tile('red','Emergency kit','100','mg hydrocortisone IM')
+    : tile('green','Daily replacement','8–10','mg/m² hydrocortisone a day')+tile('amber','Sick-day dosing','BSPED','sections 2 to 5')+tile('red','Emergency kit','100','mg vial · dose per BSPED');
+  var ids=['card','kits','supply','alert','plan','rules'];
+  var n=countOf('checks',ids);
+  return card('Key numbers <span class="muted">(NICE NG243)</span>','<div class="tiles">'+tiles+'</div><p class="small">'+(a
+      ?'Physiological dose (what healthy adrenals make): hydrocortisone 15–25 mg, prednisolone 3–5 mg or dexamethasone 0.5 mg a day.'
+      :'Physiological dose for under 16s: hydrocortisone 8 mg/m² a day. Congenital adrenal hyperplasia (CAH): 9–15 mg/m² a day.')+'</p>'+src(a?'1.3.2, 1.4.2, 1.3.10, terms':'1.3.2, 1.4.9, 1.3.10, terms'))
+  +'<div class="bigbtns"><a class="bigbtn red" href="#crisis">'+icon('alert')+'<strong>Adrenal crisis?</strong><span>Collapse, low blood pressure, drowsy, confused</span></a>'
+  +'<a class="bigbtn amber" href="#sick">'+icon('thermo')+'<strong>Unwell or stressed?</strong><span>Fever, injury, vomiting, surgery, big life events</span></a></div>'
+  +'<h3 class="sect">Explore</h3><div class="grid2">'
+  +gi('identify','search','c-blue','Spot it and test','Symptoms, who is at risk, 8–9 am cortisol')
+  +gi('meds','pill','c-teal','Medicines','Daily doses by age and type, mg/m² helper')
+  +gi('kit','kit','c-red','Emergency kit','What is in it, cards, expiry tracker')
+  +gi('sick','thermo','c-amber','Sick-day rules','Extra doses, vomiting, surgery, stress')
+  +gi('taper','down','c-purple','Stopping steroids','Tapering plan and when to test')
+  +gi('preg','heart','c-red','Pregnancy','Before, during and after birth')
+  +gi('care','cal','c-green','Follow-up and support','Reviews, tests, school, carers')
+  +gi('learn','book','c-blue','Learn','Key terms and a quick quiz')
+  +'</div>'
+  +card('Am I prepared? <span class="count">'+n+'/'+ids.length+' done</span>',
+     checkItem('checks','card',a?'NHS Steroid Emergency Card with me':'BSPED Emergency Steroid Card with my child')
+    +checkItem('checks','kits','2 or 3 emergency kits, in date, and I know how to use them')
+    +checkItem('checks','supply','Enough tablets, plus extra for sick days and travel')
+    +checkItem('checks','alert','Medical alert jewellery or phone medical ID set up')
+    +checkItem('checks','plan',a?'Family, carers and work know what to do':'School and other carers have the management plan')
+    +checkItem('checks','rules','I know the sick-day rules and when to inject')
+    +src('1.1.3, 1.1.4, 1.1.5, 1.3.7, 1.3.11'))
+  +card('About this app','<p>A plain-language teaching summary of NICE guideline NG243, <i>Adrenal insufficiency: identification and management</i> (published 28 August 2024, last updated October 2025). It covers babies, children, young people and adults. It is not made by NICE, and it supports but never replaces the full guideline and the written plan from your specialist team.</p><p><b>Emergency (UK): 999.</b> <a class="inl" href="'+NICE+'" target="_blank" rel="noopener">Read the full guideline</a></p>','warn');
+};
+function gi(h,ic,c,t,s){return '<a class="gi" href="#'+h+'"><span class="ic '+c+'">'+icon(ic)+'</span><b>'+t+'</b><span>'+s+'</span></a>';}
+
+P.crisis=function(){
+  var a=A();
+  var top=a
+    ? card('Suspected adrenal crisis','<p class="big">Give hydrocortisone by injection <b>now</b>, then go to hospital by ambulance. No referral is needed.</p><div class="btnrow"><a class="btn white" href="tel:999">Call 999</a><a class="btn white-o" href="#kit">Emergency kit</a></div>'+src('1.7.1, 1.7.2'),'alert')
+    : card('Suspected adrenal crisis (under 16)','<p class="big">Follow your child\'s management plan and <b>section 1 of the BSPED consensus guidelines</b> for the emergency injection dose. Get emergency help.</p><div class="btnrow"><a class="btn white" href="tel:999">Call 999</a><a class="btn white-o" href="'+BSPED+'" target="_blank" rel="noopener">BSPED guidance</a></div>'+src('1.7.10, 1.1.4, 1.1.5'),'alert');
+  var suspect=card('When to suspect a crisis',
+     '<h3>Critically unwell with any of:</h3>'+ul(['Low blood pressure, including dizziness or a drop on standing','Darker skin (primary adrenal insufficiency only)','Low sodium','Low blood sugar, particularly in children','Shock or collapse','Not getting better with the first treatments'])
+    +'<h3>Milder signs in someone with, or at high risk of, adrenal insufficiency:</h3>'+ul(['Unusual tiredness (lethargy)','Pale skin','Clammy skin','Feeling cold or feverish','Confusion or acting differently','Weakness'])+src('1.6.1, 1.6.2'));
+  var now=a
+    ? card('What to do now',steps([
+        '<b>Inject hydrocortisone into a muscle straight away</b> (or into a vein in hospital). Anyone can give the muscle injection, including you, using your emergency kit. The kit vial is 100 mg.',
+        'There is <b>no risk of overdose</b> from hydrocortisone in an emergency, so do not wait.',
+        '<b>Go to hospital by ambulance.</b> You do not need a referral.',
+        'Afterwards, tell your team that you used the emergency injection.'])+src('1.7.1, 1.7.2, 1.3.10, 1.1.4'))
+    : card('What to do now',steps([
+        'Give the emergency intramuscular hydrocortisone from the kit at the dose in '+bsped('BSPED section 1')+' and your child\'s plan.',
+        'Get emergency help (999).',
+        'Afterwards, tell your child\'s team that the emergency injection was used.'])+'<p class="small">NG243 does not set its own crisis doses for under 16s. It refers to section 1 of the BSPED consensus guidelines.</p>'+src('1.7.10, 1.1.4'));
+  var hosp=a
+    ? card('In hospital <span class="pill">for clinicians</span>',steps([
+        'Give <b>1 litre of 0.9% sodium chloride IV over 30 minutes</b>.',
+        'Monitor blood pressure, heart rate, electrolytes and glucose frequently.',
+        'Keep hydrocortisone going: an IV infusion over 24 hours (make sure it is not interrupted), or IM or IV injections 4 times a day, until haemodynamically stable and able to take and absorb oral glucocorticoids.',
+        'If severely unwell (for example sepsis) or in intensive care, after the first 100 mg dose: <b>200 mg IV over 24 hours</b>, or <b>50 mg IM or IV 4 times a day</b>, and seek endocrinology advice.',
+        'Continue 0.9% sodium chloride, guided by haemodynamics and electrolytes, until stable.',
+        'Then oral: at least <b>40 mg hydrocortisone a day in 2–4 doses</b>, or at least <b>10 mg prednisolone a day in 1–2 doses</b>, until the cause has resolved and the person is clinically stable.',
+        'Find and treat the underlying cause. Involve the specialist endocrine team throughout the stay.'])+src('1.7.3 to 1.7.9, 1.4.6, 1.4.7'))
+    : card('In hospital <span class="pill">for clinicians</span>','<p>For babies, children and young people under 16, NG243 says to follow <b>section 1</b> of the '+bsped()+' for emergency management of adrenal crisis.</p>'+src('1.7.10'));
+  return top+now+suspect+hosp;
+};
+
+P.sick=function(){
+  var a=A(),sit=T.sit||'';
+  var SITS=[['fever','Fever or infection'],['injury','Injury needing medical care'],['vomit','Vomited after a dose'],['cant','Can\'t keep tablets down'],['surgery','Surgery or procedure'],['psych','Big emotional stress'],['mh','Severe mental health crisis'],['life','Long or demanding day'],['preg','Pregnant']];
+  var chips='<div class="chips" role="group" aria-label="Situation">'+SITS.map(function(s){return '<button type="button" class="chip'+(sit===s[0]?' on':'')+'" data-act="sit" data-v="'+s[0]+'" aria-pressed="'+(sit===s[0])+'">'+s[1]+'</button>';}).join('')+'</div>';
+  var h=card('What is happening?','<p class="muted" style="margin-bottom:10px">Tap one to see what NG243 advises'+(a?'':' for under 16s')+'.</p>'+chips+'<div id="sit_out">'+sitResult(sit)+'</div>');
+  if(a){
+    h+=card('Sick-day dose helper',
+      '<div class="row2"><div class="field"><label for="sd_drug">Usual steroid</label><select id="sd_drug" data-calc="sick">'
+      +opt('sd_drug','hc','Hydrocortisone')+opt('sd_drug','mr','Modified-release hydrocortisone')+opt('sd_drug','pred','Prednisolone')
+      +'</select></div><div class="field"><label for="sd_dose">Usual total a day (mg)</label><input id="sd_dose" inputmode="decimal" autocomplete="off" data-calc="sick" value="'+val('sd_dose')+'" placeholder="e.g. 20"></div></div><div id="sick_out"></div>');
+    h+=card('Vomited after a dose?',
+      '<p>If you vomit <b>within 30 minutes</b> of a tablet dose, take another dose at <b>double</b> the original once the vomiting settles. If you vomit again within 30 minutes, <b>inject IM hydrocortisone and go to the emergency department</b>.</p>'
+      +'<div class="field"><label for="vd">Dose you vomited (mg)</label><input id="vd" inputmode="decimal" autocomplete="off" data-calc="vomit" value="'+val('vd')+'" placeholder="e.g. 10"></div><div id="vomit_out"></div>'
+      +'<h3>30-minute watch</h3><div class="timer" id="vt">'+timerText()+'</div><div class="btnrow"><button type="button" class="btn" data-act="timer">'+(timerEnd&&timerEnd>Date.now()?'Restart':'Start')+'</button><button type="button" class="btn ghost" data-act="timerReset">Reset</button></div>'
+      +'<p class="hint" id="vtmsg"'+(timerEnd&&timerEnd<=Date.now()?'':' hidden')+'>30 minutes have passed since you started the watch.</p>'+src('1.4.5'));
+    h+=card('Sick-day rules (16 and over)',ul([
+      'Physiological stress means a fever or an injury that needs medical attention. It includes illness, invasive procedures, surgery and pregnancy, including labour or pregnancy loss.',
+      'During it, take at least <b>40 mg hydrocortisone a day in 2–4 doses</b>, or at least <b>10 mg prednisolone a day in 1–2 doses</b>, until the illness or injury has resolved.',
+      'Already taking <b>10 mg prednisolone or more a day</b>? You do not need extra sick-day doses, but you can split the day\'s dose into 2 equal doses.',
+      'On <b>modified-release hydrocortisone</b>? Your team should give you immediate-release hydrocortisone for sick days.',
+      'Do not keep the higher dose going for a long time. Watch for signs of too much steroid (see Care).',
+      'If you cannot absorb tablets, for example with prolonged diarrhoea and vomiting, you need hospital admission and <b>100 mg hydrocortisone IM or IV</b>.',
+      'Surgery or invasive procedures: IM or IV glucocorticoids in line with tables 1 and 2 in Woodcock et al.',
+      'Keep extra tablet supplies for sick days at all times.'])+src('terms, 1.4.1 to 1.4.8'));
+  } else {
+    h+=card('Sick-day rules (under 16)','<p>For babies, children and young people up to 16, NG243 says to follow <b>sections 2 to 5</b> of the '+bsped()+' for extra steroids during illness, injury and surgery, and to use your child\'s written management plan.</p>'
+      +ul(['Physiological stress means a fever or an injury that needs medical attention. It includes illness, invasive procedures and surgery.','Your team should give you extra oral steroid supplies for sick days, and immediate-release hydrocortisone if your child takes modified-release hydrocortisone.','Share the plan with school and other caregivers.'])+src('1.4.9, 1.4.1, 1.1.5, terms'));
+  }
+  h+=card('Emotional stress',
+     (a?'<p>Sudden, intense emotional stress (for example a bereavement, exams, a wedding or a divorce): consider sick-day dosing for <b>1 or 2 days</b>. In a severe mental health crisis, consider sick-day dosing, and <b>100 mg IM hydrocortisone</b> if the person cannot take tablets.</p>'
+        :'<p>Sudden, intense emotional stress (for example a bereavement or exams): consider <b>1 or 2 sick-day doses</b> and follow section 5 of the '+bsped()+'.</p>')
+    +'<h3>Ways to reduce stress</h3>'+ul(['Condition-specific support groups and peer support','Reasonable adjustments at work, school, college or university','Self-management, including activities that help you relax','NHS Talking Therapies or mental health services (self-referral is possible)'])+src('terms, 1.5.1 to 1.5.5'));
+  return h;
+};
+function opt(id,v,l){var cur=T[id]||(id==='sd_drug'?'hc':'');return '<option value="'+v+'"'+(cur===v?' selected':'')+'>'+l+'</option>';}
+function sitResult(s){
+  if(!s)return '';
+  var a=A(),ref='',b='',c='amber';
+  var sick16='Take at least <b>40 mg hydrocortisone a day in 2–4 doses</b>, or at least <b>10 mg prednisolone a day in 1–2 doses</b>, until it has resolved. If you already take 10 mg prednisolone or more a day, no extra is needed. You can split the day\'s dose into 2 equal doses.';
+  var kids='Follow sections 2 to 5 of the '+bsped()+' and your child\'s management plan.';
+  switch(s){
+    case 'fever':case 'injury':
+      b=a?'<b>Sick-day dosing</b><p>'+sick16+'</p>':'<b>Sick-day dosing</b><p>'+kids+'</p>';ref=a?'1.4.2, 1.4.3':'1.4.9';break;
+    case 'vomit':
+      b=a?'<b>Double dose, then watch</b><p>If you vomit within 30 minutes of a dose, take a further dose at double the original once the vomiting settles. If it happens again within 30 minutes, inject IM hydrocortisone and go to the emergency department. Use the helper below.</p>':'<b>Follow the BSPED sick-day rules</b><p>'+kids+'</p>';ref=a?'1.4.5':'1.4.9';c=a?'amber':'amber';break;
+    case 'cant':
+      b=a?'<b>Hospital needed</b><p>If you cannot absorb tablets (for example prolonged diarrhoea and vomiting), give <b>100 mg hydrocortisone IM</b> and go to hospital. Treat it as a possible adrenal crisis.</p><p><a class="inl" href="#crisis">Open the crisis steps</a></p>':'<b>Treat as a possible crisis</b><p>Follow your child\'s plan and the '+bsped('BSPED guidance (sections 1 to 5)')+', and get emergency help.</p><p><a class="inl" href="#crisis">Open the crisis steps</a></p>';ref=a?'1.4.6, 1.7.1':'1.7.10, 1.4.9';c='red';break;
+    case 'surgery':
+      b=a?'<b>Steroid cover by injection</b><p>For planned or emergency surgery or invasive procedures, the team gives IM or IV glucocorticoids in line with tables 1 and 2 in Woodcock et al.</p>':'<b>Follow BSPED</b><p>'+kids+'</p>';ref=a?'1.4.8':'1.4.9';c='blue';break;
+    case 'psych':
+      b=a?'<b>Consider sick-day dosing for 1 or 2 days</b><p>'+sick16+'</p>':'<b>Consider 1 or 2 sick-day doses</b><p>Follow section 5 of the '+bsped()+'.</p>';ref=a?'1.5.1':'1.5.3';break;
+    case 'mh':
+      b=a?'<b>Consider sick-day dosing</b><p>If the person cannot take tablets, consider <b>100 mg IM hydrocortisone</b>.</p>':'<b>Consider 1 or 2 sick-day doses</b><p>Follow section 5 of the '+bsped()+' and get help from your child\'s team.</p>';ref=a?'1.5.2':'1.5.3';c=a?'red':'amber';break;
+    case 'life':
+      b='<b>Adjust for the day</b><p>Your dose may need adjusting for an unusually long day, endurance exercise, shift work or travel, including crossing time zones. Agree how with your team.</p>';ref='1.8.7, 1.1.4';c='blue';break;
+    case 'preg':
+      b='<b>See the pregnancy section</b><p>Pregnancy has its own rules, including an extra 20 mg hydrocortisone straight away for fever, infection or injury.</p><p><a class="inl" href="#preg">Open pregnancy</a></p>';ref='1.4.17';c='blue';break;
+  }
+  return '<div class="res '+c+'">'+b+'</div>'+src(ref);
+}
+
+P.kit=function(){
+  var a=A();
+  var items=[['inj','An intramuscular hydrocortisone injection: premixed hydrocortisone sodium phosphate 100 mg/1 ml (1 vial), <b>or</b> hydrocortisone sodium succinate 100 mg powder with 5 ml or 10 ml water for injection (1 vial)'],
+    ['blue','2 blue needles'],['syr','2 × 2 ml syringes'],['instr','Easy-to-follow written instructions (with pictures) on preparing and giving the injection, and on safe disposal of needles and syringes'],['cards','Steroid emergency cards']];
+  if(!a){items.push(['gel','Glucose gel (babies, children and young people under 16 only)']);items.push(['orange','1 orange needle and a 1 ml syringe (babies under 1 year only)']);}
+  var ids=items.map(function(i){return i[0];});
+  return card('Who should have a kit',ul([
+      'Primary or secondary adrenal insufficiency: <b>2 or 3 kits</b>.',
+      a?'Tertiary adrenal insufficiency, 16 and over: consider a kit if you have had an adrenal crisis before.':'Tertiary adrenal insufficiency, under 16: consider a kit.',
+      'You, your family and carers should be trained to use it.'])+src(a?'1.3.7, 1.3.8, 1.3.11':'1.3.7, 1.3.9, 1.3.11'))
+   +card('What is in each kit <span class="count">'+countOf('kitHave',ids)+'/'+ids.length+'</span>',items.map(function(i){return checkItem('kitHave',i[0],i[1]);}).join('')+src('1.3.10'))
+   +card('Expiry tracker','<p>Check the expiry date on the hydrocortisone, needles and syringes, and replace them when needed. Enter each kit\'s earliest expiry date.</p>'
+      +[1,2,3].map(function(n){var id='k'+n;return '<div class="exp"><label for="'+id+'">Kit '+n+'</label><input type="date" id="'+id+'" data-kit="'+id+'" value="'+esc(S.kit[id]||'')+'" style="font:inherit;padding:8px 10px;border:1.5px solid var(--line);border-radius:10px;min-height:42px"><div class="st" id="'+id+'_st">'+kitStatus(S.kit[id])+'</div></div>';}).join('')
+      +'<p class="small">Dates are saved on this device only.</p>'+src('1.3.11'))
+   +card('Cards and alerts',ul([
+      a?'<b>NHS Steroid Emergency Card</b> for adults.':'<b>BSPED Emergency Steroid Card</b> for children and young people.',
+      'Medical alert jewellery, and medical alerts or medical ID on your phone.',
+      'A <b>blue steroid treatment card</b> for people taking steroids for other conditions who are at risk of tertiary adrenal insufficiency.'])+src('1.1.3, 1.4.11'));
+};
+function kitStatus(s){
+  var d=dParse(s);if(!d)return '';
+  var today=new Date();today.setHours(0,0,0,0);
+  var days=Math.round((d-today)/86400000);
+  if(days<0)return '<span class="st bad">Expired '+(-days)+' day'+(days===-1?'':'s')+' ago: replace it</span>';
+  if(days===0)return '<span class="st bad">Expires today: replace it</span>';
+  if(days<=60)return '<span class="st soon">Expires in '+days+' day'+(days===1?'':'s')+'</span>';
+  return '<span class="st ok">In date: '+days+' days left</span>';
+}
+
+P.identify=function(){
+  var a=A();
+  T.cAge=T.cAge||(a?'adult':'child');T.cCtx=T.idCtx||'dx';
+  return card('When to think of adrenal insufficiency','<p>Consider it with unexplained <b>darker skin</b>, or when 1 or more of these persist with no other explanation:</p>'
+      +ul(['Weight loss','Craving salt','Nausea or vomiting','Poor appetite or unable to finish a meal','Diarrhoea','Dizziness or light-headedness on standing','Low sodium or high potassium','Lethargy','Early puberty','Feeling of muscle weakness','Low blood sugar (particularly in children)','Faltering growth (children)','Collapse with low blood pressure (particularly in children)','Prolonged jaundice in newborns'])
+      +'<p class="small">Darker skin may not be visible on black or brown skin. Ask whether skin colour has changed, and look inside the cheeks and at any surgical scars.</p>'+src('1.2.1, 1.2.2'))
+   +card('More common in people who',ul([
+      'Have recently <b>stopped steroids</b> (any route) after more than 4 weeks (16 and over) or more than 3 weeks (under 16)',
+      'Take steroids at physiological doses or above (any route) and have had physiological stress',
+      'Take opioids, checkpoint inhibitors, adrenal enzyme inhibitors, or medicines that affect cortisol, such as some antifungals or antiretrovirals',
+      'Have primary hypothyroidism, type 1 diabetes, premature ovarian insufficiency or autoimmune polyendocrinopathy syndrome',
+      'Have hypothalamic or pituitary tumours or disease, including infections and infiltrative disorders',
+      'Have had cranial, pituitary, hypothalamic or nasopharyngeal radiotherapy'])
+      +'<p class="small">Think of it in babies and children with differences in sex development, such as ambiguous genitalia or both testes undescended.</p>'+src('1.2.3, 1.2.4'))
+   +card('Cortisol result helper <span class="pill">for clinicians</span>',
+      '<div class="tabs" role="tablist" style="box-shadow:none;background:var(--bg)"><button type="button" role="tab" class="'+(T.cCtx==='dx'?'on':'')+'" data-act="cctx" data-v="dx" aria-selected="'+(T.cCtx==='dx')+'">Suspected AI</button><button type="button" role="tab" class="'+(T.cCtx==='wd'?'on':'')+'" data-act="cctx" data-v="wd" aria-selected="'+(T.cCtx==='wd')+'">During steroid withdrawal</button></div>'
+      +cortForm()+'<div id="cort_out"></div>')
+   +card('Testing rules',ul([
+      'Suspected crisis? Do not wait for tests: <a class="inl" href="#crisis">treat now</a>.',
+      'Offer an <b>8 am to 9 am serum cortisol</b> test from age 1. Under 1 year: measure at any time of day and get paediatric or paediatric endocrinology advice on the result.',
+      'Do <b>not</b> test people taking oral steroids at physiological doses or above.',
+      'Steroids by other routes (inhaled, intramuscular or topical) at physiological doses or above can give a low 8 am to 9 am cortisol.',
+      'After an IM or joint steroid injection, wait <b>4 weeks</b> before the test.',
+      'Oral oestrogen raises cortisol results: stop it for <b>6 weeks</b> before the test. Use other contraception, or consider switching HRT to a skin (transdermal) preparation. In a suspected crisis, test anyway and allow for the oestrogen when reading the result.',
+      'The cut-offs apply only to modern immunoassays. Follow local guidance for other assays.'])+src('1.2.5 to 1.2.13'));
+};
+function cortForm(){
+  return '<div class="row2"><div class="field"><label for="cAge">Age</label><select id="cAge" data-calc="cort">'
+   +['adult|16 and over','child|1 to under 16','baby|Under 1 year'].map(function(x){var p=x.split('|');return '<option value="'+p[0]+'"'+(T.cAge===p[0]?' selected':'')+'>'+p[1]+'</option>';}).join('')
+   +'</select></div><div class="field"><label for="cVal">8–9 am cortisol (nmol/L)</label><input id="cVal" inputmode="decimal" autocomplete="off" data-calc="cort" value="'+val('cVal')+'" placeholder="e.g. 220"></div></div>';
+}
+
+P.meds=function(){
+  T.medTab=T.medTab||(A()?'adult':'child');
+  var t=T.medTab;
+  var tabs='<div class="tabs" role="tablist">'+[['adult','16 and over'],['child','1 to under 16'],['baby','Under 1']].map(function(x){return '<button type="button" role="tab" class="'+(t===x[0]?'on':'')+'" data-act="medtab" data-v="'+x[0]+'" aria-selected="'+(t===x[0])+'">'+x[1]+'</button>';}).join('')+'</div>';
+  var D={
+   adult:{
+     p:[['First choice','Hydrocortisone 15–25 mg a day by mouth, in 2–4 divided doses'],['Alternatives','Prednisolone 3–5 mg a day (if growth has stopped)<br>Modified-release hydrocortisone tablets'],['Mineralocorticoid','Fludrocortisone: start at 50 micrograms a day and adjust by response, up to 300 micrograms. Consider a higher dose for young, physically active people.']],
+     c:[['First choice','Hydrocortisone 15–25 mg a day in 2–4 divided doses. Consider higher doses with specialist advice if needed to control CAH.'],['Alternatives','Prednisolone 3–5 mg a day (if growth has stopped), with higher doses possible on specialist advice<br>Modified-release hydrocortisone capsules<br>Dexamethasone 300–500 micrograms a day (specialist advice only)'],['Mineralocorticoid','Fludrocortisone: as for primary adrenal insufficiency']],
+     s:[['First choice','Hydrocortisone 15–25 mg a day in 2–3 divided doses'],['Alternatives','Prednisolone 3–5 mg a day (if growth has stopped)<br>Modified-release hydrocortisone tablets'],['Mineralocorticoid','Do not offer']],
+     note:'In August 2024, modified-release hydrocortisone tablets were off-label for under 18s, and fludrocortisone above 300 micrograms a day was off-label. See the BNF for liver or kidney problems, pregnancy and breastfeeding.',ref:'1.3.1, 1.3.2 table 2'},
+   child:{
+     p:[['First choice','Hydrocortisone 8–10 mg/m² a day by mouth, in 3–4 divided doses'],['Alternatives','Prednisolone 3–5 mg a day in 1–2 doses (if growth has stopped)<br>Over 12 years: consider modified-release hydrocortisone tablets'],['Mineralocorticoid','Fludrocortisone: start at 50–300 micrograms a day, adjusted by response']],
+     c:[['First choice','Hydrocortisone 9–15 mg/m² a day in 3–4 divided doses'],['Alternatives','Prednisolone 3–5 mg a day in 1–2 doses (if growth has stopped)<br>Over 12 years: consider modified-release hydrocortisone capsules'],['Mineralocorticoid','Fludrocortisone: start at 50–300 micrograms a day, adjusted by response']],
+     s:[['First choice','Hydrocortisone 8–10 mg/m² a day in 3–4 divided doses'],['Alternatives','Prednisolone 3–5 mg a day in 1–2 doses (if growth has stopped)<br>Over 12 years: consider modified-release hydrocortisone tablets'],['Mineralocorticoid','Do not offer']],
+     note:'Modified-release options are for when there are adherence concerns or immediate-release hydrocortisone or prednisolone is unsuitable. In August 2024, modified-release hydrocortisone tablets were off-label for under 18s. See the BNFC for liver or kidney problems.',ref:'1.3.1, 1.3.2 table 3'},
+   baby:{
+     p:[['Glucocorticoid','Hydrocortisone 8–10 mg/m² a day by mouth, in 3–4 equally divided doses'],['Mineralocorticoid','Fludrocortisone: start at 50–200 micrograms a day. Higher once-daily doses may be needed, and the dose may need adjusting if salt supplements are given.']],
+     c:[['Glucocorticoid','Hydrocortisone 9–15 mg/m² a day in 3–4 equally divided doses. Consider higher doses with specialist advice if needed.'],['Mineralocorticoid','Fludrocortisone: as for primary adrenal insufficiency']],
+     s:[['Glucocorticoid','Hydrocortisone 8–10 mg/m² a day in 3–4 equally divided doses'],['Mineralocorticoid','Do not offer']],
+     note:'See the BNFC for liver or kidney problems.',ref:'1.3.1, 1.3.2 table 4'}
+  }[t];
+  function cond(title,rows){return '<div class="cond"><h3>'+title+'</h3>'+rows.map(function(r){return '<div class="kv"><div class="k">'+r[0]+'</div>'+r[1]+'</div>';}).join('')+'</div>';}
+  var h=tabs+card('Daily replacement',
+      cond('Primary adrenal insufficiency',D.p)+cond('Congenital adrenal hyperplasia (CAH)',D.c)+cond('Secondary and tertiary adrenal insufficiency',D.s)
+      +(t!=='baby'?'<p class="small">With several daily doses of immediate-release hydrocortisone, give the larger dose in the morning and the smaller dose in the evening, like the body\'s own daily rhythm. The best dose depends on how the person responds.</p>':'')
+      +'<p class="small">'+D.note+'</p>'+src(D.ref));
+  if(t==='adult'){
+    h+=card('Physiological dose check','<p>Compare a daily steroid dose with what healthy adrenal glands make (16 and over).</p><div class="row2"><div class="field"><label for="ph_drug">Steroid</label><select id="ph_drug" data-calc="phys">'
+      +['hc|Hydrocortisone','pred|Prednisolone','dex|Dexamethasone'].map(function(x){var p=x.split('|');return '<option value="'+p[0]+'"'+((T.ph_drug||'hc')===p[0]?' selected':'')+'>'+p[1]+'</option>';}).join('')
+      +'</select></div><div class="field"><label for="ph_dose">Total a day (mg)</label><input id="ph_dose" inputmode="decimal" autocomplete="off" data-calc="phys" value="'+val('ph_dose')+'" placeholder="e.g. 5"></div></div><div id="phys_out"></div>');
+  } else {
+    h+=card('mg/m² helper','<p>Turns the mg/m² ranges into mg a day. Body surface area (BSA) uses the Mosteller formula: √(height cm × weight kg ÷ 3600). The prescriber sets the actual dose.</p><div class="row2"><div class="field"><label for="bh">Height (cm)</label><input id="bh" inputmode="decimal" autocomplete="off" data-calc="bsa" value="'+val('bh')+'" placeholder="e.g. 110"></div><div class="field"><label for="bw">Weight (kg)</label><input id="bw" inputmode="decimal" autocomplete="off" data-calc="bsa" value="'+val('bw')+'" placeholder="e.g. 19"></div></div><div id="bsa_out"></div>');
+  }
+  h+=card('Other prescribing points',ul([
+      'Increase the replacement dose for people taking enzyme-inducing medicines, for example some antiretrovirals.',
+      'Do not use a subcutaneous pump, or IM or IV hydrocortisone, for routine daily replacement.',
+      'Primary adrenal insufficiency with low sodium despite the maximum fludrocortisone dose: consider sodium chloride supplements on specialist advice.',
+      'Severe salt wasting at presentation (for example in newborn babies): IV 0.9% sodium chloride on specialist advice.',
+      'Never stop steroids suddenly unless your team advises it.'])+src('1.3.3 to 1.3.6, 1.1.4'));
+  return h;
+};
+
+P.taper=function(){
+  var a=A();
+  return card('Who this is for','<p>People who have taken steroids for an underlying condition for <b>more than '+(a?'4 weeks':'3 weeks')+'</b> ('+(a?'16 and over':'under 16')+') and no longer need them. Stopping suddenly can cause adrenal insufficiency. The team that started the steroid decides on tapering.</p>'+src('1.9.1, 1.2.3'),'info')
+   +card('Standard taper',steps([
+      'Reduce to a daily <b>physiological dose</b>: '+(a?'hydrocortisone 15–25 mg, prednisolone 3–5 mg or dexamethasone 0.5 mg a day':'hydrocortisone 8 mg/m² a day')+'.',
+      'Then consider taking that dose <b>every other day for 2 weeks</b>,',
+      'then <b>twice a week for 2 weeks</b>,',
+      'then <b>stop</b>.'])
+      +'<button type="button" class="check'+(T.long?' on':'')+'" data-act="long" aria-pressed="'+!!T.long+'" style="margin-top:12px;border-top:1px solid var(--line)"><span class="box" aria-hidden="true"></span><span>Taken steroids for <b>more than 12 weeks</b></span></button>'
+      +(T.long?'<div class="res amber"><b>Use a slower taper</b><p>After reaching the physiological dose, consider a slower taper than the standard one. On prednisolone: once the dose is 3 mg a day, consider the Imperial Centre for Endocrinology prednisolone withdrawal regimen.</p></div>'+src('1.9.2')
+        :'<div class="field" style="margin-top:12px"><label for="tp">Plan dates: first every-other-day dose</label><input type="date" id="tp" data-calc="taper" value="'+val('tp')+'"></div><div id="taper_out"></div>'+src('terms, 1.9.1')))
+   +card('Switching steroids for the taper',ul(a?['Consider changing from dexamethasone to prednisolone to taper below a physiological dose.','Do not routinely change from prednisolone to hydrocortisone.']:['Consider changing to hydrocortisone to taper below a physiological dose (from dexamethasone, and possibly from prednisolone).'])+src('1.9.3, 1.9.4'))
+   +card('What to expect',ul([
+      'Temporary tiredness, poor appetite and low mood are common.',
+      'Sick-day rules and steroid cover for surgery and invasive procedures still apply.',
+      'Family and carers should know the signs of adrenal insufficiency (see <a class="inl" href="#identify">Spot it</a>).'])+src('1.9.5, 1.9.6'))
+   +card('Signs of adrenal insufficiency during the taper?',steps([
+      'Take <b>double the physiological dose</b> each day until the symptoms go.',
+      'Then the physiological dose daily for <b>1 week</b>.',
+      'Then stop using a slower taper, if one has not been tried already.'])
+      +(a?'':'<p class="small">This also applies to a child with a low 8 am to 9 am cortisol after the first taper.</p>')+src('1.9.7'),'warn')
+   +card('Testing during withdrawal <span class="pill">for clinicians</span>',ul([
+      a?'16 and over: consider an 8 am to 9 am cortisol <b>only</b> after a slower taper and if symptoms of adrenal insufficiency develop.':'Under 16: consider an 8 am to 9 am cortisol after the first taper, even without symptoms.',
+      'Before the test, pause <b>prednisolone for 24 hours</b>, <b>hydrocortisone for 12 hours</b> or <b>dexamethasone for 72 hours</b>. Then restart at the physiological dose.'])
+      +'<h3>Read the result</h3>'+(function(){T.cCtx='wd';T.cAge=T.cAge&&T.cAge!=='baby'?T.cAge:(a?'adult':'child');return cortForm().replace('<option value="baby"'+(T.cAge==='baby'?' selected':'')+'>Under 1 year</option>','');})()+'<div id="cort_out"></div>'+src('1.9.8 to 1.9.10, table 5'));
+};
+
+P.preg=function(){
+  return card('Before pregnancy',ul(['Get pre-pregnancy counselling from clinicians experienced in adrenal insufficiency in pregnancy.','Keep taking glucocorticoids (and fludrocortisone in primary adrenal insufficiency). This is safe and important in pregnancy.'])+src('1.4.12, 1.4.13'))
+   +card('During pregnancy',ul(['Tell your GP and pregnancy specialist as soon as possible.','A multidisciplinary team experienced in adrenal insufficiency should monitor you.','In the third trimester, doses may be increased if needed, based on symptoms, sodium levels and blood pressure on standing.'])+src('1.4.14 to 1.4.16'))
+   +card('Extra steroids in pregnancy',
+      '<h3>Fever, infection, injury needing medical attention, or short-term vomiting from illness or early pregnancy</h3><p>Take an <b>extra 20 mg hydrocortisone straight away</b>, then follow sick-day dosing: at least 40 mg hydrocortisone a day in 2–4 doses, or at least 10 mg prednisolone a day in 1–2 doses.</p>'
+     +'<h3>Pregnancy sickness</h3><p>Take your steroids when you are not feeling sick. Ask your team for advice if it goes on.</p>'
+     +'<div class="res red"><b>Hyperemesis gravidarum (severe pregnancy sickness)</b><p>Inject <b>100 mg hydrocortisone IM</b> straight away and go to the emergency department or early pregnancy unit.</p><p>In hospital: antiemetics, fluids, and 200 mg IV hydrocortisone over 24 hours or 50 mg IM or IV 4 times a day, with specialist advice on dose and duration. After discharge: sick-day dosing until the daily vomiting stops.</p></div>'+src('1.4.17'))
+   +card('Labour and birth','<p>For steroid cover during labour and planned or emergency caesarean section, NG243 refers to NICE\'s guideline on intrapartum care for women with existing medical conditions or obstetric complications and their babies.</p>'+src('1.4.18'))
+   +card('After the birth',ul(['Sick-day dosing of oral steroids for <b>48 hours</b>, then back to the usual dose (see tables 1 and 2 in Woodcock et al).','Ongoing physical stress after the birth: follow sick-day dosing.','If doses were raised in the third trimester, reduce them gradually to pre-pregnancy doses.'])+src('1.4.19 to 1.4.21'));
+};
+
+P.care=function(){
+  var a=A();
+  var U=['wl|Weight loss','sat|Feeling full quickly','app|Poor appetite','nau|Nausea','fat|Tiredness affecting daily life','pig|Skin getting darker (primary AI)','mw|Muscle weakness'];
+  var O=['wg|Weight gain','ia|Increased appetite','sl|Disturbed sleep','sk|Thin skin','dm|New or worse diabetes','bp|New or worse high blood pressure','cu|Cushingoid look (round face)','inf|Skin infections','acne|Acne','thr|Thrush','fr|Fractures from minor knocks','ht|Height loss'];
+  T.box=T.box||{};
+  function tick(list,g){return list.map(function(x){var p=x.split('|'),id=g+p[0],on=!!T.box[id];return '<button type="button" class="check'+(on?' on':'')+'" data-act="box" data-id="'+id+'" aria-pressed="'+on+'"><span class="box" aria-hidden="true"></span><span>'+p[1]+'</span></button>';}).join('');}
+  var nu=U.filter(function(x){return T.box['u'+x.split('|')[0]];}).length,no=O.filter(function(x){return T.box['o'+x.split('|')[0]];}).length;
+  var verdict=(nu||no)?'<div class="res amber"><b>'+(nu?nu+' sign'+(nu>1?'s':'')+' of too little':'')+(nu&&no?' · ':'')+(no?no+' sign'+(no>1?'s':'')+' of too much':'')+'</b><p>Raise these at your next review. The aim is a dose that matches what the body would make.</p></div>':'';
+  return card('Reviews',ul([
+      'Ongoing reviews with a specialist team.',
+      a?'Adults on stable doses, confident with self-management, or taking steroids for other conditions may need fewer reviews.':'Under 16: an appointment <b>at least every 6 months</b> and a face-to-face review <b>at least once a year</b> to check height and weight and adjust doses.',
+      'More frequent reviews around diagnosis, during rapid growth or puberty, when needs or family circumstances change quickly, during transfer to adult services, if there are worries about taking medicines or managing safely, and for vulnerable people.'])+src('1.8.1 to 1.8.5'))
+   +card('Is the dose right?','<div class="two"><div><h3 style="margin-top:0">Too little</h3>'+tick(U,'u')+'</div><div><h3 style="margin-top:0">Too much <span class="muted" style="font-size:12px">(on higher than standard doses)</span></h3>'+tick(O,'o')+'</div></div>'+verdict
+      +'<p class="small">'+(a?'':'In children and young people, also watch growth rate and the timing of puberty. ')+'Primary adrenal insufficiency: light-headedness or salt craving can mean too little fludrocortisone, and swollen ankles or high blood pressure too much. Renin may be measured.</p>'+src('1.8.8, 1.8.9, box 1'))
+   +card('At a review they will ask about',ul(['How you feel emotionally and how you manage everyday activities','How well you understand the condition and how confident you feel','Taking your medicines','How often you need extra sick-day doses or emergency injections','Your understanding of sick-day rules','Adrenal crises, hospital admissions and infections'])+src('1.8.6'))
+   +card('Tests',(a?ul(['Blood pressure lying and standing','Electrolytes','HbA1c','Bone density at least once in the 5 years after diagnosis','Lipid profile'])
+       :ul(['Blood pressure lying and standing, electrolytes and HbA1c','Changes in personal or family circumstances, including school','Signs of low blood sugar','Height and weight','Progress through puberty, and periods if relevant','Bone age (left hand and wrist X-ray) while still growing','Bone density once growth stops, or after frequent, minor-injury or unexpected fractures']))
+      +'<p class="small">Cortisol day series are not used routinely to check hydrocortisone doses.</p>'+src(a?'1.8.10, 1.8.12':'1.8.10, 1.8.11, 1.8.12'))
+   +card('Information you should be given',ul([
+      'How to get '+(a?'the NHS Steroid Emergency Card':'the BSPED Emergency Steroid Card')+' and medical alert jewellery',
+      'How to set up medical alerts, medical ID and apps on your phone',
+      'Support groups and charities, and free NHS prescriptions',
+      'How to talk about the condition with employers, schools, friends and family',
+      'Why steroids are life-essential, why they were prescribed and for how long',
+      'When to take extra doses, how to give the emergency injection, and when to call 999',
+      'Keeping a good supply of tablets, including when travelling or moving between homes',
+      'Adjusting dose times for time zones, fasting, shift work or broken sleep',
+      'Not stopping steroids suddenly unless your team advises it'])+'<p class="small">You can still ask for information and support later, even if you declined it before.</p>'+src('1.1.3, 1.1.4, 1.1.8'))
+   +card('School, care settings and carers',ul([
+      a?'Healthcare providers in other settings, including residential care and prisons, should get a management plan.':'Parents and carers should get a management plan and share it with the school and other caregivers.',
+      'Information needs are reviewed as children grow up, at transitions (starting school or university) and at big life events (such as having children).',
+      'Carers, including young carers, have a right to a carer\'s assessment.',
+      'End of life care: steroids continue unless stopping active treatment is agreed together. Once-daily formulations and routes such as subcutaneous or IM are used.'])+src('1.1.5 to 1.1.9, 1.8.13, 1.8.14'));
+};
+
+P.learn=function(){
+  T.lt=T.lt||'quiz';
+  var tabs='<div class="tabs" role="tablist"><button type="button" role="tab" class="'+(T.lt==='quiz'?'on':'')+'" data-act="lt" data-v="quiz" aria-selected="'+(T.lt==='quiz')+'">Quiz</button><button type="button" role="tab" class="'+(T.lt==='terms'?'on':'')+'" data-act="lt" data-v="terms" aria-selected="'+(T.lt==='terms')+'">Key terms</button></div>';
+  if(T.lt==='terms'){
+    var terms=[
+      ['Primary adrenal insufficiency','Disease of the adrenal glands themselves. Addison\'s disease (autoimmune) is the most common cause in adults, and congenital adrenal hyperplasia in children.'],
+      ['Secondary adrenal insufficiency','The pituitary gland does not make enough ACTH, often because of pituitary disease, tumours or their treatment.'],
+      ['Tertiary adrenal insufficiency','The hypothalamus does not make enough CRH. Most often this is from taking steroids for more than 4 weeks, which suppresses the body\'s own system, so stopping steroids can cause adrenal insufficiency.'],
+      ['Physiological dose','The dose that matches what healthy adrenals make. 16 and over: hydrocortisone 15–25 mg, prednisolone 3–5 mg or dexamethasone 0.5 mg a day. Under 16: hydrocortisone 8 mg/m² a day. It can vary with factors such as weight.'],
+      ['Physiological stress','A fever or an injury that needs medical attention. It includes illness, invasive procedures, surgery and pregnancy (including labour or pregnancy loss).'],
+      ['Psychological stress','Sudden, intense emotional stress, such as a bereavement, exams, a wedding or a divorce.'],
+      ['Sick-day dosing and rules','Adjusting steroid doses during physiological stress to copy the rise in cortisol a healthy body makes when unwell.'],
+      ['Emergency management kit','Hydrocortisone for IM injection that anyone, including the person themselves, can give when an adrenal crisis is suspected.']];
+    return tabs+card('Key terms',terms.map(function(t){return '<div class="term"><b>'+t[0]+'</b>'+t[1]+'</div>';}).join('')+src('terms used in this guideline'));
+  }
+  var Q=[
+    ['An adult with adrenal insufficiency is drowsy and clammy with low blood pressure. What comes first?',['Check a cortisol level first','Give IM or IV hydrocortisone straight away','Double the next tablet dose'],1,'Suspected crisis: inject hydrocortisone immediately, then ambulance to hospital (1.7.1, 1.7.2).'],
+    ['An adult on hydrocortisone has a fever and needs to see a doctor. What is the minimum daily hydrocortisone?',['20 mg a day','At least 40 mg a day in 2–4 doses','100 mg a day'],1,'Sick-day dosing: at least 40 mg hydrocortisone, or at least 10 mg prednisolone, a day (1.4.2).'],
+    ['You vomit 20 minutes after your tablet. What next?',['Skip it until tomorrow','Once the vomiting settles, take a further dose at double the original','Take the same dose again immediately'],1,'If you vomit again within 30 minutes: IM hydrocortisone and go to the emergency department (1.4.5).'],
+    ['An adult taking 15 mg prednisolone a day gets flu. Is extra sick-day dosing needed?',['No, but the dose can be split into 2 equal doses','Yes, add 40 mg hydrocortisone','Yes, double to 30 mg'],0,'At 10 mg prednisolone a day or more, no extra sick-day dosing is needed (1.4.3).'],
+    ['Who can give the emergency IM hydrocortisone injection?',['Only a doctor','Only a paramedic or nurse','Anyone, including the person themselves'],2,'Anyone can give it, and there is no risk of overdose in an emergency (1.7.1).'],
+    ['An adult\'s 8–9 am cortisol is 120 nmol/L. What does NG243 advise?',['Adrenal insufficiency is very unlikely','Adrenal insufficiency is possible: refer to endocrinology','Repeat the test in a year'],1,'Below 150 nmol/L: may have adrenal insufficiency, refer, and consider starting treatment (table 1).'],
+    ['After a steroid joint injection, how long before an 8–9 am cortisol test?',['24 hours','1 week','4 weeks'],2,'Wait 4 weeks after an IM or intra-articular steroid injection (1.2.11).']];
+  var score=0,answered=0;
+  var qs=Q.map(function(q,i){
+    var ans=S.quiz['q'+i];var done=ans!==undefined&&ans!==null;
+    if(done){answered++;if(ans===q[2])score++;}
+    return '<div class="q"><b>'+(i+1)+'. '+q[0]+'</b>'+q[1].map(function(o,j){var cls=done?(j===q[2]?' right':(j===ans?' wrong':'')):'';return '<button type="button" class="opt'+cls+'" data-act="quiz" data-q="'+i+'" data-o="'+j+'"'+(done?' disabled':'')+'>'+o+'</button>';}).join('')
+      +(done?'<p class="small" style="margin-top:4px">'+(ans===q[2]?'<b style="color:var(--green)">Correct.</b> ':'<b style="color:var(--red)">Not quite.</b> ')+q[3]+'</p>':'')+'</div>';
+  }).join('');
+  return tabs+card('Quick quiz <span class="count">Score '+score+' / '+Q.length+'</span>',qs+(answered?'<div class="btnrow"><button type="button" class="btn ghost" data-act="quizReset">Try again</button></div>':''));
+};
+
+/* ---------- calculators ---------- */
+var CALC={
+  sick:function(){
+    var drug=T.sd_drug||'hc',d=num('sd_dose'),h='';
+    if(d!==null&&(d<0||d>200)){out('sick_out','<p class="hint">Check the dose: enter the total mg per day.</p>');return;}
+    if(drug==='mr'){h='<div class="res amber"><b>Switch to immediate-release hydrocortisone</b><p>At least 40 mg a day in 2–4 divided doses (for example 20 mg twice a day or 10 mg four times a day) until the illness or injury has resolved.</p></div>'+src('1.4.1, 1.4.2');}
+    else if(drug==='hc'){h='<div class="res amber"><b>At least 40 mg hydrocortisone a day</b><p>In 2–4 divided doses, for example 20 mg twice a day or 10 mg four times a day, until the illness or injury has resolved.'+(d!==null&&d>=40?' Your usual daily dose already meets this minimum.':'')+'</p></div>'+src('1.4.2');}
+    else if(d===null){h='<p class="hint">Enter your usual daily prednisolone dose.</p>';}
+    else if(d>=10){h='<div class="res green"><b>No extra sick-day dose needed</b><p>On '+fmt(d)+' mg a day you can split the day\'s dose into 2 equal doses: '+fmt(d/2)+' mg twice a day.</p></div>'+src('1.4.3');}
+    else{h='<div class="res amber"><b>At least 10 mg prednisolone a day</b><p>In 1–2 divided doses (for example 10 mg once a day or 5 mg twice a day) until the illness or injury has resolved.</p></div>'+src('1.4.2');}
+    out('sick_out',h);
+  },
+  vomit:function(){
+    var d=num('vd');
+    if(d===null){out('vomit_out','');return;}
+    if(d<=0||d>200){out('vomit_out','<p class="hint">Check the dose.</p>');return;}
+    out('vomit_out','<div class="res amber"><b>Further dose: '+fmt(2*d)+' mg</b><p>Take it once the vomiting settles (double the '+fmt(d)+' mg dose). Vomit again within 30 minutes? Inject IM hydrocortisone and go to the emergency department.</p></div>');
+  },
+  phys:function(){
+    var drug=T.ph_drug||'hc',d=num('ph_dose');
+    if(d===null){out('phys_out','');return;}
+    if(d<0||d>500){out('phys_out','<p class="hint">Check the dose.</p>');return;}
+    var lo={hc:15,pred:3,dex:0.5}[drug],hi={hc:25,pred:5,dex:0.5}[drug],name={hc:'hydrocortisone',pred:'prednisolone',dex:'dexamethasone'}[drug];
+    var range=drug==='dex'?'0.5 mg':lo+'–'+hi+' mg';
+    var r;
+    if(d<lo)r='<div class="res blue"><b>Below the physiological dose</b><p>The physiological dose of '+name+' is '+range+' a day.</p></div>';
+    else if(d<=hi)r='<div class="res green"><b>At the physiological dose</b><p>The physiological dose of '+name+' is '+range+' a day.</p></div>';
+    else r='<div class="res amber"><b>Above the physiological dose</b><p>The physiological dose of '+name+' is '+range+' a day.</p></div>';
+    if(d>=lo)r+='<p class="small">At or above this dose: do not test for adrenal insufficiency while taking oral steroids at this dose. If taken for more than 4 weeks, stop by reducing to the physiological dose and tapering (see <a class="inl" href="#taper">Stopping steroids</a>).</p>';
+    out('phys_out',r+src('terms, 1.2.7, 1.9.1'));
+  },
+  bsa:function(){
+    var h=num('bh'),w=num('bw');
+    if(h===null||w===null){out('bsa_out','<p class="hint">Enter height and weight.</p>');return;}
+    if(h<30||h>220||w<0.5||w>200){out('bsa_out','<p class="hint">Check the height and weight.</p>');return;}
+    var b=Math.sqrt(h*w/3600);
+    function r(x){return (Math.round(x*b*10)/10).toString();}
+    out('bsa_out','<div class="res blue"><b>BSA '+(Math.round(b*100)/100)+' m²</b>'
+      +'<p>Primary or secondary/tertiary (8–10 mg/m²): <b>'+r(8)+'–'+r(10)+' mg</b> hydrocortisone a day</p>'
+      +'<p>CAH (9–15 mg/m²): <b>'+r(9)+'–'+r(15)+' mg</b> hydrocortisone a day</p>'
+      +'<p>Physiological dose (8 mg/m²): <b>'+r(8)+' mg</b> a day</p>'
+      +'<p>Split into 3–4 doses'+(T.medTab==='baby'?' (equal doses under 1 year)':', larger in the morning')+'.</p></div>'+src('1.3.2 tables 3 and 4, terms'));
+  },
+  cort:function(){
+    var v=num('cVal'),age=T.cAge||'adult',ctx=T.cCtx||'dx';
+    if(age==='baby'){out('cort_out','<div class="res blue"><b>Under 1 year</b><p>Measure cortisol at any time of day and get paediatric or paediatric endocrinology advice on the result.</p></div>'+src('1.2.10'));return;}
+    if(v===null){out('cort_out','<p class="hint">Enter the 8 am to 9 am serum cortisol in nmol/L.</p>');return;}
+    if(v<0||v>3000){out('cort_out','<p class="hint">Check the value (nmol/L).</p>');return;}
+    var ad=age==='adult',team=ad?'endocrinology':'paediatrics or paediatric endocrinology',r;
+    if(ctx==='dx'){
+      if(v<150)r='<div class="res red"><b>Below 150: may have adrenal insufficiency</b><p>'+(ad?'Refer to endocrinology and consider starting treatment.':'Refer <b>urgently</b> to paediatrics or paediatric endocrinology.')+' If acutely unwell, follow the <a class="inl" href="#crisis">emergency management</a> for '+(ad?'16 and over':'under 16s')+'.</p></div>';
+      else if(v<=300)r='<div class="res amber"><b>150 to 300: uncertain</b><p>Consider repeating the test. If it stays in this range, seek '+team+' advice or referral.</p></div>';
+      else r='<div class="res green"><b>Above 300: very unlikely</b><p>Adrenal insufficiency is very unlikely.</p></div>';
+      r+=src('1.2.9 table 1');
+    } else {
+      if(v<150)r='<div class="res red"><b>Below 150: restart steroids</b><p>Restart glucocorticoids and refer to '+team+'.</p></div>';
+      else if(v<=300)r='<div class="res amber"><b>150 to 300: uncertain</b><p>Consider repeating the test. If it stays in this range, seek '+team+' advice or referral.</p></div>';
+      else r='<div class="res green"><b>Above 300: stop steroids</b><p>Adrenal insufficiency is very unlikely. Stop glucocorticoids.</p></div>';
+      r+=src('1.9.8 to 1.9.10 table 5');
+    }
+    out('cort_out',r+'<p class="small">Cut-offs are for modern immunoassays only.</p>');
+  },
+  taper:function(){
+    var d=dParse(T.tp);
+    if(!d){out('taper_out','');return;}
+    var rows=[['Every other day','Physiological dose on alternate days',d,addDays(d,13)],['Twice a week','Physiological dose 2 days a week',addDays(d,14),addDays(d,27)]];
+    out('taper_out','<div class="res blue">'+rows.map(function(r){return '<p><b style="display:inline">'+r[0]+':</b> '+dFmt(r[2])+' to '+dFmt(r[3])+'</p>';}).join('')+'<p><b style="display:inline">Stop:</b> '+dFmt(addDays(d,28))+'</p></div><p class="small">Use only if your team agrees this plan. Sick-day rules still apply while tapering.</p>');
+  }
+};
+function runCalcs(){Object.keys(CALC).forEach(function(k){if(document.querySelector('[data-calc="'+k+'"]'))CALC[k]();});}
+
+/* ---------- timer ---------- */
+function timerText(){if(!timerEnd)return '30:00';var l=Math.max(0,timerEnd-Date.now());var m=Math.floor(l/60000),s=Math.floor(l%60000/1000);return (m<10?'0':'')+m+':'+(s<10?'0':'')+s;}
+function tick(){var el=document.getElementById('vt');if(el)el.textContent=timerText();if(timerEnd&&timerEnd<=Date.now()){clearInterval(timerInt);timerInt=null;var m=document.getElementById('vtmsg');if(m)m.hidden=false;}}
+
+/* ---------- router ---------- */
+var last=null;
+function render(){
+  var r=(location.hash||'#home').slice(1);if(!P[r])r='home';
+  var same=r===last;var y=window.scrollY;
+  document.getElementById('main').innerHTML=P[r]();
+  document.getElementById('htitle').textContent=TITLES[r];
+  document.getElementById('hback').hidden=(r==='home'||['crisis','sick','meds','care'].indexOf(r)>-1);
+  document.title=(r==='home'?'Adrenal Care':TITLES[r]+' – Adrenal Care')+' (NG243)';
+  [].forEach.call(document.querySelectorAll('nav a'),function(a){a.classList.toggle('on',a.dataset.nav===r);if(a.dataset.nav===r)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
+  [].forEach.call(document.querySelectorAll('.seg button'),function(b){var on=b.dataset.v===S.age;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);});
+  runCalcs();
+  if(same)window.scrollTo(0,y);else window.scrollTo(0,0);
+  last=r;
+}
+window.addEventListener('hashchange',render);
+
+/* ---------- events ---------- */
+document.addEventListener('click',function(e){
+  var el=e.target.closest('[data-act]');if(!el)return;
+  var act=el.dataset.act,v=el.dataset.v;
+  switch(act){
+    case 'age':S.age=v;save();T.medTab=null;T.cAge=null;break;
+    case 'check':S[el.dataset.g][el.dataset.id]=!S[el.dataset.g][el.dataset.id];save();break;
+    case 'sit':T.sit=T.sit===v?'':v;break;
+    case 'medtab':T.medTab=v;break;
+    case 'cctx':T.idCtx=v;break;
+    case 'lt':T.lt=v;break;
+    case 'long':T.long=!T.long;break;
+    case 'box':T.box[el.dataset.id]=!T.box[el.dataset.id];break;
+    case 'quiz':S.quiz['q'+el.dataset.q]=+el.dataset.o;save();break;
+    case 'quizReset':S.quiz={};save();break;
+    case 'timer':timerEnd=Date.now()+30*60*1000;clearInterval(timerInt);timerInt=setInterval(tick,1000);break;
+    case 'timerReset':timerEnd=null;clearInterval(timerInt);timerInt=null;break;
+  }
+  render();
+});
+function onInput(e){
+  var el=e.target;
+  if(el.dataset.kit){if(el.value)S.kit[el.dataset.kit]=el.value;else delete S.kit[el.dataset.kit];save();out(el.dataset.kit+'_st',kitStatus(el.value));return;}
+  if(!el.dataset.calc)return;
+  T[el.id]=el.value;
+  if(el.id==='cAge')T.cAge=el.value;
+  CALC[el.dataset.calc]();
+}
+document.addEventListener('input',onInput);
+document.addEventListener('change',onInput);
+
+render();
+})();
+</script>
+</body>
+</html>
